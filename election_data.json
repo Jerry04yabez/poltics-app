@@ -1,0 +1,72 @@
+[
+ {
+    "party_id": "dmk",
+    "name": "Dravida Munnetra Kazhagam",
+    "keywords": ["dmk", "rising sun", "stalin", "dravidian", "udhayanidhi"],
+    "founder": "Mr. C. N. Annadurai",
+    "current_leader": "Mr. M. K. Stalin",
+    "proposed_cm": "Mr. M. K. Stalin",
+    "symbol": "Rising Sun",
+    "slogan": "Dravidian Model of Governance"
+  },
+  {
+    "party_id": "bjp",
+    "name": "Bharatiya Janata Party - Tamil Nadu",
+    "keywords": ["bjp", "lotus", "modi", "nainar nagendran", "annamalai", "saffron"],
+    "founder": "Mr. Atal Bihari Vajpayee",
+    "current_leader": "Mr. Nainar Nagendran",
+    "proposed_cm": "TBD (Central Leadership)",
+    "symbol": "Lotus",
+    "slogan": "For a Change, For the Growth"
+  },
+  {
+    "party_id": "congress",
+    "name": "Indian National Congress - Tamil Nadu",
+    "keywords": ["congress", "inc", "hand", "rahul gandhi", "selvaperunthagai", "alliance"],
+    "founder": "Mr. Allan Octavian Hume",
+    "current_leader": "Mr. K. Selvaperunthagai",
+    "proposed_cm": "Alliance Choice (M. K. Stalin)",
+    "symbol": "Hand",
+    "slogan": "Unity in Diversity"
+  },
+  {
+    "party_id": "tvk",
+    "name": "Tamilaga Vettri Kazhagam",
+    "keywords": ["tvk", "vijay", "thalapathy", "victory"],
+    "founder": "Mr. Vijay",
+    "current_leader": "Mr. Vijay",
+    "proposed_cm": "Mr. Vijay",
+    "symbol": "Whistle",
+    "slogan": "All are equal by birth"
+  },
+  {
+    "party_id": "aiadmk",
+    "name": "All India Anna Dravida Munnetra Kazhagam",
+    "keywords": ["aiadmk", "admk", "two leaves", "eps", "mgr", "jayalalithaa"],
+    "founder": "Mr. M. G. Ramachandran",
+    "current_leader": "Mr. Edappadi K. Palaniswami",
+    "proposed_cm": "Mr. Edappadi K. Palaniswami",
+    "symbol": "Two Leaves",
+    "slogan": "Let's Protect People, Let's Redeem Tamil Nadu"
+  },
+  {
+    "party_id": "ntk",
+    "name": "Naam Tamilar Katchi",
+    "keywords": ["ntk", "seeman", "tamil nationalism", "tiger"],
+    "founder": "Mr. S. P. Adithanar",
+    "current_leader": "Mr. Seeman",
+    "proposed_cm": "Mr. Seeman",
+    "symbol": "Mic",
+    "slogan": "We are Tamils, Tamils are we"
+  },
+  {
+    "party_id": "vck",
+    "name": "Viduthalai Chiruthaigal Katchi",
+    "keywords": ["vck", "thirumavalavan", "panther", "blue", "dalit"],
+    "founder": "Mr. M. Malalchami",
+    "current_leader": "Mr. Thol. Thirumavalavan",
+    "proposed_cm": "Mr. Thol. Thirumavalavan",
+    "symbol": "Pot",
+    "slogan": "Belief in Equality, Power for the Oppressed"
+  }
+]
